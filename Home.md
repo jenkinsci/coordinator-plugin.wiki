@@ -7,3 +7,8 @@ Jenkins has various ways to configure jobs execution order, such as built-in tri
 1. Divide the whole deployment process into several parts by its nature, create separate jobs respectively, such as Maven build and packaging, transfer via SSH, database script run, static content update, some Redis commands;
 1. Create a new job of type _Coordinator Project_. , include those jobs defined in step 1, specify the execution order, group some of them under same tree node to parallel run; 
 1. Trigger the master job, select which steps to run, and monitor the status.
+
+## Author
+
+##
+
