@@ -11,9 +11,12 @@ Jenkins has various ways to configure jobs execution order, such as built-in tri
 1. Trigger the master job, select which steps to run, and monitor the status.
 
 ## Author
-https://github.com/ace-han
+[Ace Han](https://github.com/ace-han)
 
 ## Development
+
+## Licence
+MIT
 
 ## References
 https://wiki.jenkins-ci.org/display/JENKINS/Coordinator
