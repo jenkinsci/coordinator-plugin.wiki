@@ -1,5 +1,9 @@
-## Rationale
-Jenkins has various ways to configure jobs execution order , such as built-in trigger _Build after other projects are built_, post-build action _Build other projects_ and plenty of plugins. However, if you want to leverage Jenkins not only as a CI tool, but a sophisticated deployment platform, you will still miss the fine-grained build steps control seen in other product such as BuildForge. 
+Coordinator is a Jenkins plugin to let the user create _master_ job to include other ordinary jobs as build steps.
 
-## Meet Coordinator
-Coordinator plugin brings a whole new project type _Coordinator Project_, together with a specified Builder, to allow including other Jenkins jobs as _atomic_ steps, define orders an dependencies accordingly simply by drag-and- drop. For example, you can create several jobs , one for a type of task, such as Maven build and packaging,  transfer via SSH, database script run, static content update, some Redis commands. Then you create a coordinator project to include all those steps, specify the execution order, group some of them under same tree nodeto parallel run. After that, you can build and monitor with the master job, instead of navigating back and forth among several jobs.
+## Rationale
+Jenkins has various ways to configure jobs execution order, such as built-in trigger _Build after other projects are built_, post-build action _Build other projects_ and plenty of plugins. However, if you want to leverage Jenkins not only as a CI tool, but a sophisticated deployment platform, you will still miss the fine-grained build steps control seen in other product such as BuildForge. 
+
+## How to use
+1. Divide the whole deployment process into several parts by its nature, create separate jobs respectively, such as Maven build and packaging, transfer via SSH, database script run, static content update, some Redis commands;
+1. Create a new job of type _Coordinator Project_. , include those jobs defined in step 1, specify the execution order, group some of them under same tree node to parallel run; 
+1. Trigger the master job, select which steps to run, and monitor the status.
